@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link type='text/css' rel='stylesheet' href='/Styles/haiInEchipaNoastra.css' />
+    <title>Hai in echipa noastra</title>
+</head>
+<body>
+
+    
+    <div id="logo">
+        <img class="air" src="/logo-2.png" alt="Logo Oraș">
+        <img class="text" src="/logo-1.PNG" alt="Logo Oraș">
+    </div>
+
+    <div class="Compilation">
+        <div class="prezzo">
+          <h2>Alăturate nouă</h2>
+          <p>Completeaza formularul</p>
+        </div>
+        <form id="formjava" onsubmit="invio(); return false;">
+
+          <div class="form-row-1">
+            <label for="name"><strong>Nume</strong></label>
+            <label for="surname"><strong>Prenume</strong></label>
+          </div>
+          
+          <div class="form-row">
+            <input type="text" id="name" name="name">
+            <input type="text" id="surname" name="surnames">
+          </div>
+
+          <div class="form-row-1">
+            <label for="email"><strong>Email</strong></label>
+            <label for="nr"><strong>Numar</strong></label>
+          </div>
+
+          <div class="form-row">
+            <input type="email" id="email" name="email">
+            <input type="text" id="nr" name="nr">
+          </div>
+      
+          <div class="others">
+            <p>Accept Termenele si Politica de Confidențialitate</p>
+          </div>
+          <input type="submit" value="Confirma">
+        </form>
+    </div>
+
+    <div class="social">
+        <div class="social-box">
+          <img src="/Img/facebook.png" alt="Immagine 1">
+        </div>
+        <div class="social-box">
+          <img src="/Img/instagram.png" alt="Immagine 2">
+        </div>
+        <div class="social-box">
+          <img src="/Img/twitter.png" alt="Immagine 3">
+        </div>
+        <div class="social-box">
+          <img src="/Img/tik-tok.png" alt="Immagine 4">
+        </div>
+    </div>
+
+    <script>
+        function invio() {
+            const form = document.getElementById('formjava');
+            const name = form["name"].value;
+            const surname = form["surname"].value;
+            const email = form["email"].value;
+            const nr = form["nr"].value;
+            var error = "";
+
+            if (name == "") {
+                error += "Please enter your name.\n";
+            }
+
+            if (surname == "") {
+                error += "Please enter your surname.\n";
+            }
+
+            if (nr == "") {
+                error += "Please enter your number.\n";
+            }
+
+            if (email == "") {
+                error += "Please enter your email address.\n";
+            } else if (!validateEmail(email)) {
+                error += "Please enter a valid email address.\n";
+            }
+
+            if (error != "") {
+                alert(error);
+                return false;
+            }
+            
+            function validateEmail(email) {
+                var re = /\S+@\S+\.\S+/;
+                return re.test(email);
+            }
+
+            location.href = "mailto:" + email + "?Subject=" + name + " " + surname + "&Body=" + nr;
+        }
+    </script>
+
+</body>
+</html>

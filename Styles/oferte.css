@@ -1,0 +1,984 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@200&family=Libre+Baskerville&family=Raleway:wght@300&display=swap');
+
+body {
+    background-color: #FAFBFC;
+    font-family: 'Kanit', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header*/
+
+header {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 10px;
+}
+
+#nav_bar {
+    width: auto; 
+    margin-top: 8px;
+    margin-left: 10px;
+}
+
+#nav_bar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+#nav_bar li {
+    display: inline;
+    margin: 22px;
+}
+
+#nav_bar a {
+    text-decoration: none;
+    color: black;
+    font-size: 19px;
+    font-weight:600;
+}
+
+#logo {
+    position: absolute;
+    left: 20px;
+    top: 10px;
+    display: flex; 
+    align-items: center; 
+    margin-top: 20px;
+    margin-left: 75px;
+}
+
+#logo img {
+    margin-right: 5px; 
+    height: auto;
+}
+
+.air {
+    width:20px;
+}
+
+.text {
+    width: 140px;
+}
+
+/* top-part */
+.top-part {
+    margin-left: 95px;
+    margin-right: 95px;
+}
+
+.top-part h1{
+    text-align: left;
+    font-weight: bold;
+}
+
+.top-part p {
+    text-align: justify;
+}
+
+/* loc-banner */
+.loc-banner {
+    background-color: #F2F2F2;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: row;
+    width: 590px;
+    margin-left: 95px;
+    margin-right: 95px;
+}
+
+.loc-banner img {
+    object-fit: fill;
+    width: 45px;
+    margin-top: 15px;
+    height: 30px;
+    margin-right: 10px;
+}
+
+.loc-banner h2 {
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.linie {
+    margin-left: 95px;
+    margin-right: 95px;
+}
+
+/* loc-banner-2 */
+.loc-banner-2 {
+    margin-top: 20px;
+    background-color: #F2F2F2;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: row;
+    width: 350px;
+    margin-left: 95px;
+    margin-right: 95px;
+}
+
+.loc-banner-2 img {
+    object-fit: fill;
+    width: 45px;
+    margin-top: 15px;
+    height: 30px;
+    margin-right: 10px;
+}
+
+.loc-banner-2 h2 {
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+/* Container*/
+.container {
+    height: 400px;
+    gap: 25px;
+    background-color: white;
+    border: 1px solid #E0E0E0 ;
+    width:auto;
+    margin-left: 95px;
+    margin-right: 95px;
+    padding: 30px;
+    display: flex;
+    flex-direction: row;
+    margin-top: 20px;
+}
+
+.left {
+    flex: 1;
+}
+
+.right {
+    flex: 1;
+    width: 50%;
+}
+
+.rec {
+    margin-top: 0px;
+    margin-bottom: 0px;
+    width: 200px;
+    display: flex;
+    flex-direction: row;
+}
+
+.stars {
+    margin-top: 15px;
+    margin-right: 10px;
+    height: 18px;
+    display: flex;
+    flex-direction: row;
+}
+
+.star {
+    width: 18px;
+}
+
+.title-elem {
+    margin-bottom: 0px;
+    font-weight: bold;
+}
+
+.elem {
+    display: flex;
+    flex-direction: row;
+}
+
+.desc {
+    width: 400px;
+}
+
+.left-2 {
+    flex: 1;
+    flex-direction: column;
+}
+
+.right-2 {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.red {
+    margin-left: 69%;
+    background-color: #8DD3BB;
+    width: 60px;
+    height: 35px;
+    border-radius: 8px;
+}
+
+.red p {
+    text-align: center;
+}
+
+.price {
+    float: right;
+}
+
+.right-2 p {
+    text-align: right;
+}
+
+.vezi-oferta {
+    margin-top: 90px;
+    width: 100px;
+    height: 40px;
+    background-color: #E0F4FF;
+    border-radius: 8px;
+}
+
+.vezi-oferta a {
+    padding: 10px;
+    text-decoration: none; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #000; 
+}
+
+.left img {
+    height: 100%;
+    width: 100%;
+    object-fit:fill;
+    border-radius: 8px;
+}
+
+/*Footer*/
+.site-footer {
+    background-color: #8DD3BB;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.linkss {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.linkss img {
+    width: 20px;
+}
+
+.info-column {
+    width: 20%;
+    margin-left: 95px;
+}
+
+.info-column p {
+    text-align: justify;
+}
+
+.link-columns {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+}
+
+.column {
+    flex: 1;
+    margin-right: 20px;
+    font: 400 16px/22px Montserrat, sans-serif;
+}
+
+.column h3 {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.column li {
+    margin-bottom: 8px;
+}
+
+.column a {
+    text-decoration: none;
+    color: #333;
+}
+
+.column a:hover {
+    color: #555;
+}
+
+.text-footer {
+    width: 150px;
+    margin-top: 15px;
+}
+
+/*Mobile*/
+
+#mobile-menu {
+    display: none;
+    cursor: pointer;
+}
+
+.bar {
+    width: 25px;
+    height: 3px;
+    background-color: #333;
+    margin: 6px 0;
+}
+
+@media screen and (max-width: 932px) {
+    
+    body {
+        overflow-x: hidden;
+        height: auto;
+    }
+
+    header {
+        position: relative;
+        width: 100%;
+    }
+    
+    #nav_bar {
+        margin-top: 4px;
+    }
+    
+    #nav_bar ul {
+        margin: 0;
+        padding: 0;
+    }
+    
+    #nav_bar li {
+        margin: 5px;
+    }
+    
+    #nav_bar a {
+        font-size: 13px;
+    }
+    
+    /*Continut Principal*/
+    #logo {
+        position: absolute;
+        left: 20px;
+        top: 10px;
+        display: flex; 
+        align-items: center; 
+        margin-top: 0px;
+        margin-left: 95px;
+    }
+    
+    #logo img {
+        margin-right: 5px; 
+        height: auto;
+    }
+    
+    .air {
+        width:20px;
+    }
+    
+    .text {
+        width: 140px;
+    }
+    
+    
+    /* top-part */
+    .top-part {
+        margin-left: 30px;
+        margin-right: 30px;
+    }
+
+    .top-part h1{
+        text-align: left;
+        font-weight: bold;
+    }
+
+    .top-part p {
+        text-align: justify;
+    }
+
+    /* loc-banner */
+    .loc-banner {
+        background-color: #F2F2F2;
+        border-radius: 8px;
+        display: flex;
+        flex-direction: row;
+        width: 335px;
+        margin-left: 30px;
+        margin-right: 30px;
+    }
+
+    .loc-banner img {
+        object-fit: fill;
+        width: 25px;
+        margin-top: 12px;
+        height: 20px;
+        margin-right: 5px;
+    }
+
+    .loc-banner h2 {
+        margin-right: 8px;
+        font-weight: bold;
+        font-size: 15px;
+    }
+
+    .linie {
+        margin-left: 95px;
+        margin-right: 95px;
+    }
+
+    /* loc-banner-2 */
+    .loc-banner-2 {
+        margin-top: 20px;
+        background-color: #F2F2F2;
+        border-radius: 8px;
+        display: flex;
+        flex-direction: row;
+        width: 335px;
+        margin-left: 30px;
+        margin-right: 30px;
+    }
+
+    /* Container*/
+    .container {
+        height: 700px;
+        gap: 25px;
+        background-color: white;
+        border: 1px solid #E0E0E0 ;
+        width:auto;
+        margin-left: 30px;
+        margin-right: 30px;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+        margin-top: 20px;
+    }
+
+    .left {
+        flex: 1;
+    }
+
+    .right {
+        flex: 1;
+        width: 50%;
+    }
+
+    .rec {
+        margin-top: 0px;
+        margin-bottom: 0px;
+        width: 200px;
+        display: flex;
+        flex-direction: row;
+    }
+
+    .stars {
+        margin-top: 15px;
+        margin-right: 10px;
+        height: 18px;
+        display: flex;
+        flex-direction: row;
+    }
+
+    .star {
+        width: 18px;
+    }
+
+    .title-elem {
+        margin-bottom: 0px;
+        font-weight: bold;
+    }
+
+    .elem {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .desc {
+        width: 180px;
+        font-size: 12px;
+    }
+
+    .left-2 {
+        flex: 1;
+        flex-direction: column;
+    }
+
+    .right-2 {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .right-2 p {
+        text-align: right;
+        margin-left: 10px;
+    }
+
+    .red {
+        margin-left: 50%;
+        background-color: #8DD3BB;
+        width: 60px;
+        height: 35px;
+        border-radius: 8px;
+    }
+
+    .red p {
+        text-align: center;
+    }
+
+    .price {
+        display: flex;
+        flex-direction: row;
+        margin-left: 40%;
+    }
+
+    .right-2 p {
+        text-align: right;
+        margin-left: 10px;
+    }
+
+    .vezi-oferta {
+        margin-top: 90px;
+        width: 100px;
+        height: 40px;
+        background-color: #E0F4FF;
+        border-radius: 8px;
+    }
+
+    .vezi-oferta a {
+        padding: 10px;
+        text-decoration: none; 
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: #000; 
+    }
+
+    .left img {
+        height: 100%;
+        width: 100%;
+        object-fit:fill;
+        border-radius: 8px;
+    }
+    
+/*Footer*/
+.site-footer {
+    background-color: #8DD3BB;
+    padding: 0px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    margin-right: 20px;
+    font: 400 16px/22px Montserrat, sans-serif;
+}
+
+.linkss {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.linkss img {
+    width: 20px;
+}
+
+.info-column {
+    width: 90%;
+    margin-right: 0%;
+    margin-left: 5%;
+}
+
+.info-column h3 {
+    font-size: 15px;
+}
+
+.info-column p{
+    font-size: 10px;
+}
+
+.column h3 {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.column ul{
+    font-size: 10px;
+    margin-right: 0px;
+}
+
+.link-columns {
+    display: flex;
+    flex-direction: column;
+    width: 95%;
+    margin-left: 5%;
+    margin-right: 7%;
+}
+
+.text-footer {
+    width: 150px;
+    margin-top: 15px;
+}
+
+.column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.column li {
+    margin-bottom: 8px;
+}
+
+.column a {
+    text-decoration: none;
+    color: #333;
+}
+
+.column a:hover {
+    color: #555;
+}
+    
+    /*Menu bar*/
+
+    .ImageText p {
+        font-size: 14px;
+    }
+    
+    li a {
+        margin-right: 10%;
+    }
+    
+    #nav_bar ul {
+        margin-left: 0px;
+        margin-top: 10px;
+        display: none;
+        flex-direction: column;
+        background-color: #fff;
+        position: absolute;
+        width: 100%;
+        z-index: 2;
+    }
+
+    #nav_bar ul.show {
+        display: flex;
+    }
+
+    #mobile-menu {
+        display: block;
+    }
+
+    #logo {
+        top: 50%;
+        left: 25%;
+        transform: translate(-50%, -50%);
+    }
+}
+
+/*Tableta*/
+@media only screen and (min-width: 768px) and (max-width: 1180px) {
+    body {
+        overflow-x: hidden;
+        height: auto;
+    }
+
+    header {
+        position: relative;
+        width: 100%;
+    }
+    
+    #nav_bar {
+        margin-top: 4px;
+    }
+    
+    #nav_bar ul {
+        margin: 0;
+        padding: 0;
+    }
+    
+    #nav_bar li {
+        margin: 5px;
+    }
+    
+    #nav_bar a {
+        font-size: 20px;
+    }
+    
+    /*Continut Principal*/
+    #logo {
+        position: absolute;
+        left: 20px;
+        top: 10px;
+        display: flex; 
+        align-items: center; 
+        margin-top: 0px;
+        margin-left: 95px;
+    }
+    
+    #logo img {
+        margin-right: 5px; 
+        height: auto;
+    }
+    
+    .air {
+        width:20px;
+    }
+    
+    .text {
+        width: 140px;
+    }
+    
+    
+    /* top-part */
+    .top-part {
+        margin-left: 30px;
+        margin-right: 30px;
+    }
+
+    .top-part h1{
+        text-align: left;
+        font-weight: bold;
+    }
+
+    .top-part p {
+        text-align: justify;
+    }
+
+    /* loc-banner */
+    .loc-banner {
+        background-color: #F2F2F2;
+        border-radius: 8px;
+        display: flex;
+        flex-direction: row;
+        width: 335px;
+        margin-left: 30px;
+        margin-right: 30px;
+    }
+
+    .loc-banner img {
+        object-fit: fill;
+        width: 25px;
+        margin-top: 12px;
+        height: 20px;
+        margin-right: 5px;
+    }
+
+    .loc-banner h2 {
+        margin-right: 8px;
+        font-weight: bold;
+        font-size: 15px;
+    }
+
+    .linie {
+        margin-left: 95px;
+        margin-right: 95px;
+    }
+
+    /* loc-banner-2 */
+    .loc-banner-2 {
+        margin-top: 20px;
+        background-color: #F2F2F2;
+        border-radius: 8px;
+        display: flex;
+        flex-direction: row;
+        width: 335px;
+        margin-left: 30px;
+        margin-right: 30px;
+    }
+
+    /* Container*/
+    .container {
+        height: 950px;
+        gap: 25px;
+        background-color: white;
+        border: 1px solid #E0E0E0 ;
+        width:auto;
+        margin-left: 30px;
+        margin-right: 30px;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+        margin-top: 20px;
+    }
+
+    .left {
+        flex: 1;
+    }
+
+    .right {
+        flex: 1;
+        width: 50%;
+    }
+
+    .rec {
+        margin-top: 0px;
+        margin-bottom: 0px;
+        width: 200px;
+        display: flex;
+        flex-direction: row;
+    }
+
+    .stars {
+        margin-top: 15px;
+        margin-right: 10px;
+        height: 18px;
+        display: flex;
+        flex-direction: row;
+    }
+
+    .star {
+        width: 18px;
+    }
+
+    .title-elem {
+        margin-bottom: 0px;
+        font-weight: bold;
+    }
+
+    .elem {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .desc {
+        width: 510px;
+        font-size: 18px;
+    }
+
+    .left-2 {
+        flex: 1;
+        flex-direction: column;
+    }
+
+    .right-2 {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .right-2 p {
+        text-align: right;
+        margin-left: 10px;
+        font-size: 18px;
+    }
+
+    .red {
+        margin-left: 50%;
+        background-color: #8DD3BB;
+        width: 60px;
+        height: 35px;
+        border-radius: 8px;
+    }
+
+    .red p {
+        text-align: center;
+    }
+
+    .price {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .right-2 p {
+        text-align: right;
+        margin-left: 10px;
+    }
+
+    .vezi-oferta {
+        margin-top: 100px;
+        width: 150px;
+        height: 50px;
+        background-color: #E0F4FF;
+        border-radius: 8px;
+        font-size: 20px;
+    }
+
+    .vezi-oferta a {
+        padding: 10px;
+        text-decoration: none; 
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: #000; 
+    }
+
+    .left img {
+        height: 100%;
+        width: 100%;
+        object-fit:fill;
+        border-radius: 8px;
+    }
+        
+    /*Footer*/
+    .site-footer {
+        background-color: #8DD3BB;
+        padding: 0px;
+        display: flex;
+        justify-content:unset;
+        margin-top: 30px;
+    }
+
+    .column {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        margin-right: 20px;
+        font: 400 16px/22px Montserrat, sans-serif;
+    }
+
+    .info-column {
+        width: 40%;
+        margin-right: 0%;
+        margin-left: 5%;
+    }
+
+    .link-columns {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        margin-left: 0%;
+        margin-right: 0%;
+        justify-content: space-between;
+    }
+
+    /*Menu bar*/
+
+    .ImageText p {
+        font-size: 20px;
+    }
+    
+    li a {
+        margin-right: 10%;
+    }
+    
+    #nav_bar ul {
+        margin-left: 0px;
+        margin-top: 10px;
+        display: none;
+        flex-direction: column;
+        background-color: #fff;
+        position: absolute;
+        width: 100%;
+        z-index: 2;
+    }
+
+    #nav_bar ul.show {
+        display: flex;
+    }
+
+    #mobile-menu {
+        display: block;
+    }
+
+    #logo {
+        top: 50%;
+        left: 35%;
+        transform: translate(-50%, -50%);
+    }
+}

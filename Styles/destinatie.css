@@ -1,0 +1,1291 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@200&family=Libre+Baskerville&family=Raleway:wght@300&display=swap');
+
+
+body {
+    background-color: white;
+    font-family: 'Kanit', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header*/
+
+header {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 10px;
+}
+
+#nav_bar {
+    width: auto; 
+    margin-top: 8px;
+    margin-left: 10px;
+}
+
+#nav_bar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+#nav_bar li {
+    display: inline;
+    margin: 22px;
+}
+
+#nav_bar a {
+    text-decoration: none;
+    color: black;
+    font-size: 19px;
+    font-weight:600;
+}
+
+#logo {
+    position: absolute;
+    left: 20px;
+    top: 10px;
+    display: flex; 
+    align-items: center; 
+    margin-top: 20px;
+    margin-left: 75px;
+}
+
+#logo img {
+    margin-right: 5px; 
+    height: auto;
+}
+
+.air {
+    width:20px;
+}
+
+.text {
+    width: 140px;
+}
+
+/*Footer*/
+.site-footer {
+    background-color: #8DD3BB;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 0px;
+}
+
+.info-column {
+    width: 20%;
+    margin-left: 80px;
+}
+
+.linkss {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.linkss img {
+    width: 20px;
+}
+
+.info-column p {
+    text-align: justify;
+}
+
+.link-columns {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+}
+
+.column {
+    flex: 1;
+    margin-right: 20px;
+    font: 400 16px/22px Montserrat, sans-serif;
+}
+
+.column h3 {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.column li {
+    margin-bottom: 8px;
+}
+
+.column a {
+    text-decoration: none;
+    color: #333;
+}
+
+.column a:hover {
+    color: #555;
+}
+
+.text-footer {
+    width: 150px;
+    margin-top: 15px;
+}
+
+/* Foto sus */
+.container {
+    padding-top: 30px;
+    padding-bottom: 30px;
+    background-color: #E0F4FF;
+    display: flex;
+    width: auto;
+    height: 475px;
+    gap: 15px;
+}
+
+.half {
+    flex: 2;
+    display: flex;
+    width: 80%;
+    margin-left: 95px;
+}
+
+.half img {
+    width: 100%;
+    object-fit:fill;
+    border-radius: 8px;
+}
+
+.quarter {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.half-right {
+    flex: 1;
+    display: flex;
+    flex-direction:row;
+    gap: 20px;
+    margin-right: 95px;
+}
+
+.half-right img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/*Informati generale*/
+.inf-gen {
+    background-color: #FFFFFF;
+    height: 40px;
+}
+
+.inf-gen p {
+    margin-left: 95px;
+    font-size: 15px;
+}
+
+/*Main content*/
+
+.main-content {
+    display: flex;
+    gap: 30px;
+    width: 100%;
+    background-color: #F4F4F4;
+    padding-bottom: 50px;
+}
+
+.half-2 {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    margin-left: 95px;
+}
+
+.half-2 h1 {
+    margin-bottom: 0px;
+    font-weight: bold;
+}
+
+.half-right-2 {
+    flex: 1;
+    display: flex;
+    flex-direction:column;
+    gap: 20px;
+    margin-right: 95px;
+}
+
+.rec {
+    margin-top: 0px;
+    margin-bottom: 0px;
+    width: 220px;
+    display: flex;
+    flex-direction: row;
+}
+
+.stars {
+    margin-top: 15px;
+    margin-right: 10px;
+    height: 18px;
+    display: flex;
+    flex-direction: row;
+}
+
+.star {
+    width: 18px;
+}
+
+.rec-2 {
+    margin-top: 0px;
+    margin-bottom: 10px;
+    width: 200px;
+    display: flex;
+    flex-direction: row;
+}
+
+.rec-2 img {
+    margin-top: 0px;
+    width: 35px;
+    height: 25px;
+}
+
+.rec-2 p {
+    margin-top: 0px;
+    font-size: 15px;
+}
+
+/*Despre oras*/
+.despre-oras {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+
+.despre-oras h3 {
+    font-weight: bold;
+}
+
+.despre-oras p {
+    text-align: justify;
+}
+
+.despre-oras img {
+    object-fit: fill;
+    width: 100%;
+    height: 500px;
+    border-radius: 8px;
+}
+
+.sub-poza {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+.despre-oras h2 {
+    font-size: 20px;
+}
+
+/*Ce ofera hotelu*/
+.colu {
+    display: flex;
+    flex-direction: column;
+}
+
+.services{
+    display: flex;
+    height: 50px;
+}
+
+.services_l {
+    flex: 1;
+    display: flex;
+    height: 50px;
+    align-content: center;
+    align-items: center;
+    text-align: left;
+}
+
+.services_l img {
+    width: fit-content;
+    height: 40px;
+}
+
+.services_r {
+    flex: 1;
+    display: flex;
+    height: 50px;
+    align-content: center;
+    align-items: center;
+    text-align: left;
+}
+
+.services_r img {
+    width: fit-content;
+    height: 40px;
+}
+
+.services_l p,
+.services_r p {
+    margin-left: 20px;
+}
+
+/*Despre-oras-dreapta*/
+.imagem {
+    width: 100%;
+    margin-top: 80px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+.ex {
+    margin-bottom: 0px;
+    font-weight: bold;
+}
+
+.location {
+    display: flex;
+    flex-direction: column;
+}
+
+.el {
+    display: flex;
+    align-items: center;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.el img {
+    object-fit: fill;
+    width: 15px;
+    margin-right: 10px;
+}
+
+.text-container {
+    display: flex;
+    justify-content: space-between;
+    flex-grow: 1;
+    margin-bottom: 0px;
+    margin-top: 0px;
+}
+
+.text-container p {
+    margin-bottom: 5px;
+    margin-top: 0px; 
+}
+
+.left-text {
+    margin: 0;
+}
+
+.right-text {
+    margin: 0;
+}
+
+
+/*Compilazione*/
+.Compilation {
+    background-color: #FFFFFF;
+    border: 1px solid #c9c9c9;
+    border-radius: 15px;
+    width: 100%;
+    height: 630px;
+    margin-top: 23px;
+    position: sticky;
+    top: 20px; 
+    z-index: 1000;
+}
+
+form {
+    width: 100%;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.prezzo{
+    display: flex;
+    align-items: center;
+    margin-left: 10%;
+}
+
+.prezzo h2 {
+    width: fit-content;
+    margin-right: 10px;
+}
+
+.prezzo p {
+    width: fit-content;
+    font-size: 18px;
+} 
+
+label {
+    width: 100%;
+    text-align: left;
+    margin-left: 10%;
+    font-size: 18px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"]{
+    background-color: #E0E0E0;
+    align-items: center;
+    width: 80%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+input[type="submit"] {
+    background-color:  #4F4F4F;
+    width: 85%;
+    height: 50px;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: white;
+    color: black;
+}
+
+.others {
+    text-align: center;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.prezzo_2{
+    display: flex;
+    align-items: center;
+    align-content: center;
+    margin-left: 7.5%;
+    margin-right: 7.5%;
+}
+
+.prezzo_2 div {
+    flex: 1;
+    font-size: 18px;
+}
+
+.left {
+    text-align: left;
+    margin-left: 2%;
+}
+
+.right {
+    text-align: right;
+}
+
+.left p,
+.right p {
+    margin-top: 0px;
+}
+
+.linea {
+    color: #333;
+    margin-left: 7.5%;
+    margin-right: 7.5%;
+}
+
+/*Mobile*/
+
+#mobile-menu {
+    display: none;
+    cursor: pointer;
+}
+
+.bar {
+    width: 25px;
+    height: 3px;
+    background-color: #333;
+    margin: 6px 0;
+}
+
+@media screen and (max-width: 932px) {
+    
+    body {
+        overflow-x: hidden;
+        height: auto;
+    }
+
+    header {
+        position: relative;
+        width: 100%;
+    }
+    
+    #nav_bar {
+        margin-top: 10px;
+    }
+    
+    #nav_bar ul {
+        margin-left: 0;
+        padding: 0;
+    }
+    
+    #nav_bar li {
+        margin: 6px;
+    }
+    
+    #nav_bar a {
+        font-size: 15px;
+    }
+    
+    #logo {
+        position: absolute;
+        left: 20px;
+        top: 10px;
+        display: flex; 
+        align-items: center; 
+        margin-top: 0px;
+        margin-left: 95px;
+    }
+    
+    /* Foto sus */
+    .container {
+        padding-top: 30px;
+        padding-bottom: 30px;
+        background-color: #E0F4FF;
+        display: flex;
+        width: auto;
+        flex-direction: column;
+        height: 775px;
+        gap: 15px;
+    }
+
+    .half {
+        flex: 1;
+        display: flex;
+        width: auto;
+        margin-left: 30px;
+        margin-right: 30px;
+    }
+
+    .half img {
+        width: 100%;
+        object-fit:fill;
+        border-radius: 8px;
+    }
+
+    .quarter {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .half-right {
+        flex: 1;
+        display: flex;
+        flex-direction:row;
+        gap: 20px;
+        margin-right: 30px;
+        margin-left: 30px;
+    }
+
+    .half-right img {
+        width: 100%;
+        height: 230px;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+
+    /*Footer*/
+    .site-footer {
+        background-color: #8DD3BB;
+        padding: 0px;
+        display: flex;
+        justify-content: space-between;
+        margin-top: 0px;
+    }
+
+    .column {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        margin-right: 20px;
+        font: 400 16px/22px Montserrat, sans-serif;
+    }
+
+    .linkss {
+        margin-top: 10px;
+        display: flex;
+        gap: 10px;
+    }
+
+    .linkss img {
+        width: 20px;
+    }
+
+    .info-column {
+        width: 90%;
+        margin-right: 0%;
+        margin-left: 5%;
+    }
+
+    .info-column h3 {
+        font-size: 15px;
+    }
+
+    .info-column p{
+        font-size: 10px;
+    }
+
+    .column h3 {
+        font-size: 16px;
+        font-weight: bold;
+    }
+
+    .column ul{
+        font-size: 10px;
+        margin-right: 0px;
+    }
+
+    .link-columns {
+        display: flex;
+        flex-direction: column;
+        width: 95%;
+        margin-left: 5%;
+        margin-right: 7%;
+    }
+
+    .text-footer {
+        width: 150px;
+        margin-top: 15px;
+    }
+
+    .column ul {
+        list-style: none;
+        padding: 0;
+    }
+    
+    .column li {
+        margin-bottom: 8px;
+    }
+    
+    .column a {
+        text-decoration: none;
+        color: #333;
+    }
+    
+    .column a:hover {
+        color: #555;
+    }
+
+
+    /*Main content*/
+    .main-content {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        width: 100%;
+        background-color: #F4F4F4;
+        padding-bottom: 40px;
+    }
+
+    .half-2 {
+        flex: 2;
+        display: flex;
+        flex-direction: column;
+        width: 85%;
+        margin-left: 30px;
+    }
+
+    .half-2 h1 {
+        margin-bottom: 0px;
+        font-weight: bold;
+    }
+
+    .half-right-2 {
+        flex: 1;
+        display: flex;
+        flex-direction:column;
+        gap: 20px;
+        margin-right: 30px;
+    }
+
+    .rec {
+        margin-top: 0px;
+        margin-bottom: 0px;
+        width: 220px;
+        display: flex;
+        flex-direction: row;
+    }
+
+    .stars {
+        margin-top: 15px;
+        margin-right: 10px;
+        height: 18px;
+        display: flex;
+        flex-direction: row;
+    }
+
+    .star {
+        width: 18px;
+    }
+
+    .rec-2 {
+        margin-top: 0px;
+        margin-bottom: 10px;
+        width: 200px;
+        display: flex;
+        flex-direction: row;
+    }
+
+    .rec-2 img {
+        margin-top: 0px;
+        width: 35px;
+        height: 25px;
+    }
+
+    .rec-2 p {
+        margin-top: 0px;
+        font-size: 15px;
+    }
+
+    /*Despre oras*/
+    .despre-oras {
+        display: flex;
+        flex-direction: column;
+        background-color: white;
+        padding: 15px;
+        border-radius: 8px;
+    }
+
+
+    .despre-oras h3 {
+        font-weight: bold;
+    }
+
+    .despre-oras p {
+        text-align: justify;
+    }
+
+    .despre-oras img {
+        object-fit: fill;
+        width: 100%;
+        height: 500px;
+        border-radius: 8px;
+    }
+
+    .sub-poza {
+        text-align: center;
+        margin-top: 10px;
+        font-size: 15px;
+    }
+
+    .despre-oras h2 {
+        font-size: 20px;
+    }
+
+    /*Ce ofera hotelu*/
+    .colu {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .services{
+        display: flex;
+        height: 50px;
+    }
+
+    .services_l {
+        flex: 1;
+        display: flex;
+        height: 50px;
+        align-content: center;
+        align-items: center;
+        text-align: left;
+        font-size: 12px;
+        margin-right: 5px;
+    }
+
+    .services_l img {
+        width: fit-content;
+        height: 40px;
+    }
+
+    .services_r {
+        flex: 1;
+        display: flex;
+        height: 50px;
+        align-content: center;
+        align-items: center;
+        text-align: left;
+        font-size: 12px;
+    }
+
+    .services_r img {
+        width: fit-content;
+        height: 40px;
+    }
+
+    .services_l p,
+    .services_r p {
+        margin-left: 20px;
+    }
+
+    .inf-gen p {
+        margin-left: 30px;
+        font-size: 15px;
+    }
+
+    /*Despre-oras-dreapta*/
+    .imagem {
+        width: 92%;
+        margin-top: 30px;
+        border-radius: 8px;
+        margin-left: 30px;
+        display: flex;
+    }
+
+    .ex {
+        margin-bottom: 0px;
+        margin-left: 30px;
+        font-weight: bold;
+    }
+
+    .location {
+        display: flex;
+        flex-direction: column;
+        margin-left: 30px;
+    }
+
+    .Compilation {
+        background-color: #FFFFFF;
+        border: 1px solid #c9c9c9;
+        border-radius: 15px;
+        width: 92%;
+        height: 660px;
+        margin-top: 23px;
+        position: sticky;
+        top: 20px; 
+        z-index: 1000;
+        margin-left: 30px;
+        margin-right: 30px;
+    }
+
+
+    /*Menu bar*/
+    .ImageText p {
+        font-size: 14px;
+    }
+    
+    li a {
+        margin-right: 10%;
+    }
+    
+    #nav_bar ul {
+        margin-left: 0px;
+        margin-top: 10px;
+        display: none;
+        flex-direction: column;
+        background-color: #fff;
+        position: absolute;
+        width: 100%;
+        z-index: 2;
+    }
+
+    #nav_bar ul.show {
+        display: flex;
+    }
+
+    #mobile-menu {
+        display: block;
+    }
+
+    #logo {
+        top: 50%;
+        left: 25%;
+        transform: translate(-50%, -50%);
+    }
+}
+
+/*Tableta*/
+@media only screen and (min-width: 768px) and (max-width: 1180px) {
+    body {
+        overflow-x: hidden;
+        height: auto;
+    }
+
+    header {
+        position: relative;
+        width: 100%;
+    }
+    
+    #nav_bar {
+        margin-top: 4px;
+    }
+    
+    #nav_bar ul {
+        margin: 0;
+        padding: 0;
+    }
+    
+    #nav_bar li {
+        margin: 5px;
+    }
+    
+    #nav_bar a {
+        font-size: 20px;
+    }
+
+    /* Foto sus */
+    .container {
+        padding-top: 30px;
+        padding-bottom: 30px;
+        background-color: #E0F4FF;
+        display: flex;
+        width: auto;
+        flex-direction: column;
+        height: 1020px;
+        gap: 15px;
+    }
+
+    .half {
+        flex: 1;
+        display: flex;
+        width: auto;
+        margin-left: 30px;
+        margin-right: 30px;
+    }
+
+    .half img {
+        width: 100%;
+        object-fit:fill;
+        border-radius: 8px;
+    }
+
+    .quarter {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .half-right {
+        flex: 1;
+        display: flex;
+        flex-direction:row;
+        gap: 20px;
+        margin-right: 30px;
+        margin-left: 30px;
+    }
+
+    .half-right img {
+        width: 100%;
+        height: 230px;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+
+    /*Footer*/
+    .site-footer {
+        background-color: #8DD3BB;
+        padding: 0px;
+        display: flex;
+        justify-content: space-between;
+        margin-top: 0px;
+    }
+
+    .column {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        margin-right: 20px;
+        font: 400 16px/22px Montserrat, sans-serif;
+    }
+
+    .linkss {
+        margin-top: 10px;
+        display: flex;
+        gap: 10px;
+    }
+
+    .linkss img {
+        width: 20px;
+    }
+
+    .info-column {
+        width: 90%;
+        margin-right: 0%;
+        margin-left: 5%;
+    }
+
+    .info-column h3 {
+        font-size: 15px;
+    }
+
+    .info-column p{
+        font-size: 10px;
+    }
+
+    .column h3 {
+        font-size: 16px;
+        font-weight: bold;
+    }
+
+    .column ul{
+        font-size: 10px;
+        margin-right: 0px;
+    }
+
+    .link-columns {
+        display: flex;
+        flex-direction: column;
+        width: 95%;
+        margin-left: 5%;
+        margin-right: 7%;
+    }
+
+    .text-footer {
+        width: 150px;
+        margin-top: 15px;
+    }
+
+    .column ul {
+        list-style: none;
+        padding: 0;
+    }
+    
+    .column li {
+        margin-bottom: 8px;
+    }
+    
+    .column a {
+        text-decoration: none;
+        color: #333;
+    }
+    
+    .column a:hover {
+        color: #555;
+    }
+
+
+    /*Main content*/
+    .main-content {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        width: 100%;
+        background-color: #F4F4F4;
+        padding-bottom: 40px;
+    }
+
+    .half-2 {
+        flex: 2;
+        display: flex;
+        flex-direction: column;
+        width: 92%;
+        margin-left: 30px;
+    }
+
+
+    /*Despre oras*/
+    .despre-oras {
+        display: flex;
+        flex-direction: column;
+        background-color: white;
+        padding: 15px;
+        border-radius: 8px;
+    }
+
+    .despre-oras h3 {
+        font-weight: bold;
+    }
+
+    .despre-oras p {
+        text-align: justify;
+    }
+
+    .despre-oras img {
+        object-fit: fill;
+        width: 100%;
+        height: 500px;
+        border-radius: 8px;
+    }
+
+    .sub-poza {
+        text-align: center;
+        margin-top: 10px;
+        font-size: 15px;
+    }
+
+    .despre-oras h2 {
+        font-size: 20px;
+    }
+
+    /*Ce ofera hotelu*/
+    .colu {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .services{
+        display: flex;
+        height: 50px;
+    }
+
+    .services_l {
+        flex: 1;
+        display: flex;
+        height: 50px;
+        align-content: center;
+        align-items: center;
+        text-align: left;
+        font-size: 16px;
+        margin-right: 5px;
+    }
+
+    .services_l img {
+        width: fit-content;
+        height: 40px;
+    }
+
+    .services_r {
+        flex: 1;
+        display: flex;
+        height: 50px;
+        align-content: center;
+        align-items: center;
+        text-align: left;
+        font-size: 16px;
+    }
+
+    .services_r img {
+        width: fit-content;
+        height: 40px;
+    }
+
+    .services_l p,
+    .services_r p {
+        margin-left: 20px;
+    }
+
+    .inf-gen p {
+        margin-left: 30px;
+        font-size: 15px;
+    }
+
+    /*Despre-oras-dreapta*/
+    .imagem {
+        width: 96%;
+        margin-top: 30px;
+        border-radius: 8px;
+        margin-left: 30px;
+        display: flex;
+    }
+
+    .ex {
+        margin-bottom: 0px;
+        margin-left: 30px;
+        font-weight: bold;
+    }
+
+    .location {
+        display: flex;
+        flex-direction: column;
+        margin-left: 30px;
+    }
+
+    .Compilation {
+        background-color: #FFFFFF;
+        border: 1px solid #c9c9c9;
+        border-radius: 15px;
+        width: 96%;
+        height: 660px;
+        margin-top: 23px;
+        position: sticky;
+        top: 20px; 
+        z-index: 1000;
+        margin-left: 30px;
+        margin-right: 30px;
+    }
+
+    
+    /*Footer*/
+    .site-footer {
+        background-color: #8DD3BB;
+        padding: 0px;
+        display: flex;
+        justify-content:unset;
+        margin-top: 0px;
+    }
+
+    .column {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        margin-right: 20px;
+        font: 400 16px/22px Montserrat, sans-serif;
+    }
+
+    .info-column {
+        width: 40%;
+        margin-right: 0%;
+        margin-left: 5%;
+    }
+
+    .link-columns {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        margin-left: 0%;
+        margin-right: 0%;
+        justify-content: space-between;
+    }
+
+    /*Menu bar*/
+
+    .ImageText p {
+        font-size: 20px;
+    }
+    
+    li a {
+        margin-right: 10%;
+    }
+    
+    #nav_bar ul {
+        margin-left: 0px;
+        margin-top: 10px;
+        display: none;
+        flex-direction: column;
+        background-color: #fff;
+        position: absolute;
+        width: 100%;
+        z-index: 2;
+    }
+
+    #nav_bar ul.show {
+        display: flex;
+    }
+
+    #mobile-menu {
+        display: block;
+    }
+
+    #logo {
+        top: 50%;
+        left: 35%;
+        transform: translate(-50%, -50%);
+    }
+}

@@ -1,0 +1,718 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@200&family=Libre+Baskerville&family=Raleway:wght@300&display=swap');
+
+body {
+    background-color: #FAFBFC;
+    font-family: 'Kanit', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header*/
+
+header {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 10px;
+}
+
+#nav_bar {
+    width: auto; 
+    margin-top: 8px;
+    margin-left: 10px;
+}
+
+#nav_bar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+#nav_bar li {
+    display: inline;
+    margin: 22px;
+}
+
+#nav_bar a {
+    text-decoration: none;
+    color: black;
+    font-size: 19px;
+    font-weight:600;
+}
+
+#logo {
+    position: absolute;
+    left: 20px;
+    top: 10px;
+    display: flex; 
+    align-items: center; 
+    margin-top: 20px;
+    margin-left: 75px;
+}
+
+#logo img {
+    margin-right: 5px;
+    height: auto;
+}
+
+.air {
+    width:20px;
+}
+
+.text {
+    width: 140px;
+}
+
+/*Despre noi*/
+.top-part {
+    height: 170px;
+}
+
+.top-part h1{
+    margin-left: 95px;
+    margin-right: 95px;
+}
+
+.top-part p{
+    margin-left: 95px;
+    margin-right: 95px;
+    text-align: justify;
+}
+
+/* Servici */
+.container {
+    order: 1px solid #E0E0E0 ;
+    background-color: white;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.servici {
+    margin-top: 25px;
+    margin-left: 95px;
+    margin-right: 95px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.servizio {
+    text-align: center;
+    width: 30%;
+}
+
+.servizio img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+}
+
+.servizio h3 {
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.servizio p {
+    text-align: center;
+}
+
+/* Avantajele noastre */
+.yep{
+    padding: 50px;
+    margin-left: 95px;
+    margin-right: 95px;
+    margin-top: 30px;
+    border: 1px solid #E0E0E0;
+    background-color: #E0F4FF;
+    width: auto; 
+    border-radius: 8px;
+}
+
+.avantaje {
+    width: auto;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+}
+
+.yep h2 {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.colonna {
+    display: flex;
+    flex-direction: column;
+    flex: 1; 
+}
+
+.element {
+    padding: 15px;
+    border-bottom: 1px solid #E0E0E0;
+    background-color: white;
+    margin-bottom: 60px;
+    border-radius: 8px;
+}
+
+.element p {
+    text-align: justify;
+}
+
+.element h3 {
+    font-weight: bold;
+}
+
+.spazio {
+    width: 30px;
+}
+
+/* Parteneri */
+.t-p {
+    text-align: center;
+    font-weight: bold;
+}
+
+.p-part {
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 95px;
+    margin-right: 95px;
+}
+
+.p-part img {
+    width: 130px;
+    height: 100px;
+}
+ 
+/*Footer*/
+.site-footer {
+    background-color: #8DD3BB;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.linkss {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.linkss img {
+    width: 20px;
+}
+
+.info-column {
+    width: 20%;
+    margin-left: 95px;
+}
+
+.info-column p {
+    text-align: justify;
+}
+
+.link-columns {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+}
+
+.column {
+    flex: 1;
+    margin-right: 20px;
+    font: 400 16px/22px Montserrat, sans-serif;
+}
+
+.column h3 {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.column li {
+    margin-bottom: 8px;
+}
+
+.column a {
+    text-decoration: none;
+    color: #333;
+}
+
+.column a:hover {
+    color: #555;
+}
+
+.text-footer {
+    width: 150px;
+    margin-top: 15px;
+}
+
+/*Mobile*/
+
+#mobile-menu {
+    display: none;
+    cursor: pointer;
+}
+
+.bar {
+    width: 25px;
+    height: 3px;
+    background-color: #333;
+    margin: 6px 0;
+}
+
+@media screen and (max-width: 932px) {
+    
+    body {
+        overflow-x: hidden;
+        height: auto;
+    }
+
+    header {
+        position: relative;
+        width: 100%;
+    }
+    
+    #nav_bar {
+        margin-top: 10px;
+    }
+    
+    #nav_bar ul {
+        margin-left: 0;
+        padding: 0;
+    }
+    
+    #nav_bar li {
+        margin: 6px;
+    }
+    
+    #nav_bar a {
+        font-size: 15px;
+    }
+    
+    /*Continut Principal*/
+    #logo {
+        position: absolute;
+        left: 20px;
+        top: 10px;
+        display: flex; 
+        align-items: center; 
+        margin-top: 0px;
+        margin-left: 95px;
+    }
+    
+    #logo img {
+        margin-right: 5px; 
+        height: auto;
+    }
+    
+    .air {
+        width:20px;
+    }
+    
+    .text {
+        width: 140px;
+    }
+    
+    /*Despre noi*/
+    .top-part {
+        height: 370px;
+    }
+
+    .top-part h1{
+        margin-left: 30px;
+        margin-right: 30px;
+        font-size: 20px;
+    }
+
+    .top-part p{
+        margin-left: 30px;
+        margin-right: 30px;
+        text-align: justify;
+    }
+
+
+    /* Servici */
+    .container {
+        order: 1px solid #E0E0E0 ;
+        background-color: white;
+        width: 100%;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .servici {
+        margin-top: 25px;
+        margin-left: 30px;
+        margin-right: 30px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .servizio h3 {
+        margin-top: 10px;
+        margin-bottom: 5px;
+        font-size: 15px;
+    }
+
+    .servizio p {
+        text-align: center;
+        font-size: 11px;
+    }
+
+    /* Avantajele noastre */
+    .yep{
+        padding: 20px;
+        margin-left: 30px;
+        margin-right: 30px;
+        margin-top: 30px;
+        border: 1px solid #E0E0E0;
+        background-color: #E0F4FF;
+        width: auto; 
+        border-radius: 8px;
+    }
+
+    .avantaje {
+        width: auto;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: row;
+    }
+
+    .yep h2 {
+        font-weight: bold;
+        margin-bottom: 15px;
+        font-size: 20px;
+    }
+
+    .colonna {
+        display: flex;
+        flex-direction: column;
+        flex: 1; 
+    }
+
+    .element {
+        height: 330px;
+        padding: 25px;
+        border-bottom: 1px solid #E0E0E0;
+        background-color: white;
+        margin-bottom: 60px;
+        border-radius: 8px;
+    }
+
+    .element p {
+        text-align: justify;
+        font-size: 11px;
+    }
+
+    .element h3 {
+        font-weight: bold;
+        font-size: 15px;
+    }
+
+    .spazio {
+        width: 30px;
+    }
+
+    /* Parteneri */
+    .t-p h2 {
+        font-weight: bold;
+        font-size: 20px;
+        text-align: left;
+        margin-left: 30px;
+    }
+
+    .p-part {
+        padding: 5px;
+        display: flex;
+        justify-content: space-between;
+        margin-left: 30px;
+        margin-right: 30px;
+        margin-bottom: 30px;
+    }
+
+    .p-part img {
+        width: 60px;
+        height: 30px;
+    }
+
+    /*Menu bar*/
+
+    .ImageText p {
+        font-size: 14px;
+    }
+    
+    li a {
+        margin-right: 10%;
+    }
+    
+    #nav_bar ul {
+        margin-left: 0px;
+        margin-top: 10px;
+        display: none;
+        flex-direction: column;
+        background-color: #fff;
+        position: absolute;
+        width: 100%;
+        z-index: 2;
+    }
+
+    #nav_bar ul.show {
+        display: flex;
+    }
+
+    #mobile-menu {
+        display: block;
+    }
+
+    #logo {
+        top: 50%;
+        left: 25%;
+        transform: translate(-50%, -50%);
+    }
+
+    /*Footer*/
+    .site-footer {
+        background-color: #8DD3BB;
+        padding: 0px;
+        display: flex;
+        justify-content: space-between;
+        margin-top: 0px;
+    }
+
+    .column {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        margin-right: 20px;
+        font: 400 16px/22px Montserrat, sans-serif;
+    }
+
+    .linkss {
+        margin-top: 10px;
+        display: flex;
+        gap: 10px;
+    }
+
+    .linkss img {
+        width: 20px;
+    }
+
+    .info-column {
+        width: 90%;
+        margin-right: 0%;
+        margin-left: 5%;
+    }
+
+    .info-column h3 {
+        font-size: 15px;
+    }
+
+    .info-column p{
+        font-size: 10px;
+    }
+
+    .column h3 {
+        font-size: 16px;
+        font-weight: bold;
+    }
+
+    .column ul{
+        font-size: 10px;
+        margin-right: 0px;
+    }
+
+    .link-columns {
+        display: flex;
+        flex-direction: column;
+        width: 95%;
+        margin-left: 5%;
+        margin-right: 7%;
+    }
+
+    .text-footer {
+        width: 150px;
+        margin-top: 15px;
+    }
+
+    .column ul {
+        list-style: none;
+        padding: 0;
+    }
+    
+    .column li {
+        margin-bottom: 8px;
+    }
+    
+    .column a {
+        text-decoration: none;
+        color: #333;
+    }
+    
+    .column a:hover {
+        color: #555;
+    }
+}
+
+/*Tableta*/
+@media only screen and (min-width: 768px) and (max-width: 1180px) {
+    body {
+        overflow-x: hidden;
+        height: auto;
+    }
+
+    header {
+        position: relative;
+        width: 100%;
+    }
+    
+    #nav_bar {
+        margin-top: 4px;
+    }
+    
+    #nav_bar ul {
+        margin: 0;
+        padding: 0;
+    }
+    
+    #nav_bar li {
+        margin: 5px;
+    }
+    
+    #nav_bar a {
+        font-size: 20px;
+    }
+
+    /*Despre noi*/
+    .top-part {
+        height: 240px;
+    }
+
+    /*Servicii*/
+    .servizio h3 {
+        margin-top: 10px;
+        margin-bottom: 5px;
+        font-size: 18px;
+    }
+
+    .servizio p {
+        text-align: center;
+        font-size: 16px;
+    }
+
+
+    /*Avantajele noastre*/
+    .yep h2 {
+        font-weight: bold;
+        margin-bottom: 15px;
+        font-size: 20px;
+    }
+
+    .colonna {
+        display: flex;
+        flex-direction: column;
+        flex: 1; 
+    }
+
+    .element {
+        height: 305px;
+        padding: 25px;
+        border-bottom: 1px solid #E0E0E0;
+        background-color: white;
+        margin-bottom: 60px;
+        border-radius: 8px;
+    }
+
+    .element p {
+        text-align: justify;
+        font-size: 20px;
+    }
+
+    .element h3 {
+        font-weight: bold;
+        font-size: 20px;
+    }
+
+    /* Parteneri */
+    .p-part img {
+        width: 100px;
+        height: 70px;
+    }
+
+    /*Footer*/
+    .site-footer {
+        background-color: #8DD3BB;
+        padding: 0px;
+        display: flex;
+        justify-content:unset;
+        margin-top: 0px;
+    }
+
+    .column {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        margin-right: 20px;
+        font: 400 16px/22px Montserrat, sans-serif;
+    }
+
+    .info-column {
+        width: 40%;
+        margin-right: 0%;
+        margin-left: 5%;
+    }
+
+    .link-columns {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        margin-left: 0%;
+        margin-right: 0%;
+        justify-content: space-between;
+    }
+
+    /*Menu bar*/
+
+    .ImageText p {
+        font-size: 20px;
+    }
+    
+    li a {
+        margin-right: 10%;
+    }
+    
+    #nav_bar ul {
+        margin-left: 0px;
+        margin-top: 10px;
+        display: none;
+        flex-direction: column;
+        background-color: #fff;
+        position: absolute;
+        width: 100%;
+        z-index: 2;
+    }
+
+    #nav_bar ul.show {
+        display: flex;
+    }
+
+    #mobile-menu {
+        display: block;
+    }
+
+    #logo {
+        top: 50%;
+        left: 35%;
+        transform: translate(-50%, -50%);
+    }
+}
